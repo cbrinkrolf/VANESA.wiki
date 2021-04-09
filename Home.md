@@ -1,8 +1,8 @@
 ## Wiki main page
 
 
-[Installation](../Installation)
+[Installation](Installation)
 
-[Scientific publications](../Publications)
+[Scientific publications](Publications)
 
-[Credits](../Credits)
+[Credits](Credits)
